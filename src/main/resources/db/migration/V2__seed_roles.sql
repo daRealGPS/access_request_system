@@ -1,0 +1,3 @@
+INSERT INTO roles (name)
+VALUES ('ADMIN'), ('MANAGER'), ('EMPLOYEE')
+    ON CONFLICT (name) DO NOTHING;
